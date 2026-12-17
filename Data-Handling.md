@@ -223,7 +223,7 @@ No data leaves the consultant workstation except through the consultant's explic
 
 - [`SECURITY.md`](https://github.com/Galvnyz/M365-Assess/blob/main/SECURITY.md) — read-only design principles, vulnerability reporting
 - [`PERMISSIONS.md`](Permissions) — per-section permissions matrix (generated)
-- [`docs/CHECK-STATUS-MODEL.md`](Check-Status-Model) — status semantics
+- [`CHECK-STATUS-MODEL.md`](Check-Status-Model) — status semantics
 - [Issue #788](https://github.com/Galvnyz/M365-Assess/issues/788) — `-EvidencePackage` mode (D4)
 - [Issue #786](https://github.com/Galvnyz/M365-Assess/issues/786) — License-adjusted scoring (D2)
 
