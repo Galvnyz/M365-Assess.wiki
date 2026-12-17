@@ -27,7 +27,7 @@ New here? Start with [What it covers](Scope) and the [Quickstart](Quickstart). D
 ## Review results
 
 - [Using the HTML report](Report-Guide)
-- [Redesigned report preview](Report-Preview)
+- [Full and Lightweight reports](Report-Preview)
 - [Understanding results](Understanding-Results)
 - [Scoring](Scoring)
 - [Compliance frameworks](Compliance-Frameworks)
