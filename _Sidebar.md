@@ -24,6 +24,7 @@
 - [Your first remediation](First-Remediation)
 - [Assessor decisions](Assessor-Decisions)
 - [Evidence package](Evidence-Package)
+- [OSCAL export](OSCAL-Export)
 
 **Reference**
 - [Check status model](Check-Status-Model)
