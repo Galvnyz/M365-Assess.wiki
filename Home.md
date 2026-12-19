@@ -27,6 +27,7 @@ New here? Start with [What it covers](Scope) and the [Quickstart](Quickstart). D
 ## Review results
 
 - [Using the HTML report](Report-Guide)
+- [SharePoint access review](SharePoint-Review)
 - [Full and Lightweight reports](Report-Preview)
 - [Understanding results](Understanding-Results)
 - [Scoring](Scoring)

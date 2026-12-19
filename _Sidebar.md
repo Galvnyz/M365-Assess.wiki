@@ -15,6 +15,7 @@
 
 **Review results**
 - [Using the HTML report](Report-Guide)
+- [SharePoint access review](SharePoint-Review)
 - [Full and Lightweight reports](Report-Preview)
 - [Understanding results](Understanding-Results)
 - [Scoring](Scoring)
