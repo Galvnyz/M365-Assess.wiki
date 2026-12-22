@@ -71,7 +71,7 @@ The risk level of a Fail finding: **Critical / High / Medium / Low / Info**. Set
 
 ### Status
 
-The outcome category of a check: **Pass**, **Fail**, **Warning**, **Review**, **Info**, **Skipped**, **Unknown**, **NotApplicable**, **NotLicensed**.
+The outcome category of a check: **Pass**, **Fail**, **Warning**, **Review**, **Info**, **Skipped**, **Not collected** (`Unknown` in CSV and JSON), **Unknown**, **NotApplicable**, **NotLicensed**.
 
 Pass / Fail / Warning count toward the Pass% denominator; the others don't. See [`UNDERSTANDING-RESULTS.md`](Understanding-Results) for the user-facing explanation and [`reference/CHECK-STATUS-MODEL.md`](Check-Status-Model) for the implementer detail.
 
