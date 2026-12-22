@@ -37,6 +37,7 @@ New here? Start with [What it covers](Scope) and the [Quickstart](Quickstart). D
 
 - [Your first remediation](First-Remediation)
 - [Assessor decisions](Assessor-Decisions)
+- [Share a redacted report](Redacted-Report)
 - [Evidence package](Evidence-Package)
 - [OSCAL export](OSCAL-Export)
 
