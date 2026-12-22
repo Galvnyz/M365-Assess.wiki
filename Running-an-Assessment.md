@@ -212,7 +212,7 @@ Invoke-M365Assessment -TenantId 'contoso.onmicrosoft.com' -SaveBaseline -Baselin
 # Compare against a previous baseline (adds Drift sheet to XLSX)
 Invoke-M365Assessment -TenantId 'contoso.onmicrosoft.com' -CompareBaseline 'PreChange'
 
-# Auto-save a baseline after every run
+# Auto-save a baseline after every run, and carry over its accepted risks
 Invoke-M365Assessment -TenantId 'contoso.onmicrosoft.com' -AutoBaseline
 
 # List saved baselines for a tenant
@@ -441,7 +441,9 @@ The report lists the activity under **Inventory → Outside activity** and bring
 | `-IncludeTrend` | switch | | Show the posture trend section when two or more baselines exist |
 | `-FailOn` | string[] | | CI gate: `Critical`, `High`, `Medium`, `Low`, `Regression`. See [CI/CD](CI-CD) |
 | `-AlertWebhook`, `-AlertWebhookType`, `-AlertOn` | | | Post the drift and gate summary to Teams, Slack or any JSON endpoint. See [CI/CD](CI-CD) |
-| `-AssessmentDecisionsPath` | string | | Accepted risks and attestations file. See [Assessor decisions](Assessor-Decisions) |
+| `-AssessmentDecisionsPath` | string | | Accepted risks and attestations file. With `-AutoBaseline`, later runs carry it over. See [Assessor decisions](Assessor-Decisions) |
+| `-SkipSavedDecisions` | switch | | With `-AutoBaseline`, do not carry over the decisions saved with an earlier baseline |
+| `-DecisionWarningDays` | int | `30` | Warn about, and mark in the report, decisions that expire within this many days (0 to 366). `0` turns the early warning off |
 | `-OscalFramework` | string[] | | Also write OSCAL assessment results: `nist-800-53`, `fedramp`. See [OSCAL export](OSCAL-Export) |
 | `-EvidencePackage`, `-Redact` | switch | | Build a sealed evidence package, optionally pseudonymised. See [Evidence package](Evidence-Package) |
 | `-ReportMode` | string | `Full` | `Full`, `Lightweight` or `Legacy`. See [Report customization flags](#report-customization-flags) |
